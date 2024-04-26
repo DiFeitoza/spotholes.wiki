@@ -25,5 +25,6 @@ Descreve os trabalhos realizados a cada dia na sprint.
 - Configurações gerais do projeto (estudo e ajustes nas views do projeto, criação da view de sprints, ajustes menores)
 - Confirações básicas de perfil e criação do tamplate de Issues
 - Criação das páginas de Wiki para manter a documentação: Home, Arquitetura Geral (EAP) e Projeto de Pesquisa
+- Criação da página de Wiki para Log de trabalho por cada dia de cada Sprint
 
-15:03 26/04/2024 - Pausa
+15:20 26/04/2024 - Pausa
