@@ -1,4 +1,4 @@
-# Descrição
+# Descrição do Projeto de TCC
 Abaixo segue o link para leitura do trabalho de conclusão de curso em Engenharia de Software que é base de pesquisa para o desenvolvimento deste sistema.
 
 # Dados do Projeto
