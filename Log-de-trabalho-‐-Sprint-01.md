@@ -16,7 +16,6 @@ Descreve os trabalhos realizados a cada dia na sprint.
 - Análise do Maps Bing e Google sobre trânsito
 - Registrei prints das funcionalidades
 - Bing tinha dados sobre Quixadá
-- Criação
 
 12:00 26/04/2024 - Pausa
 
@@ -28,3 +27,17 @@ Descreve os trabalhos realizados a cada dia na sprint.
 - Criação da página de Wiki para Log de trabalho por cada dia de cada Sprint
 
 15:20 26/04/2024 - Pausa
+
+17:14 26/04/2024 - Reinício
+- Configurando o projeto do zero: pesquisei um pouco sobre essa parte inicial, clonei o repo e acessei a branch de config, mas não criei ainda
+- Comecei a editar o meu perfil pessoal no Github, definições gerais e README do perfil
+- Marcamos a primeira reunião o especialista em Flutter (Clebson) para sábado.
+18:34 26/04/2024 - Pausa
+
+18:50 26/04/2024 - Reinício
+
+- Conclui a edição do perfil pessoal
+- Pesquisei sobre [fvm](https://fvm.app/) e sobre como criar o projeto flutter com as definições iniciais
+- Criei o projeto spotholes-android (não comitado)
+
+20:14 26/04/2024 - Fim
