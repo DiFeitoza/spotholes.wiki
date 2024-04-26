@@ -1,4 +1,4 @@
-# Descrição
+# Descrição da Arquitetura
 Este diagrama facilita a abstração geral do funcionamento do sistema proposto.
 
 Serão desenvolvidas duas aplicações, uma para smartphones com sistema operacional Android e outra para smartwatches WearOS.
