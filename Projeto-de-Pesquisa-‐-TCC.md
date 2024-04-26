@@ -1,7 +1,7 @@
-# Descrição do Projeto de TCC
+# Descrição do Projeto de Pesquisa
 Abaixo segue o link para leitura do trabalho de conclusão de curso de bacharelado em Engenharia de Software que é base de pesquisa para o desenvolvimento deste sistema.
 
-# Dados do Projeto
+# Dados do Projeto de Pesquisa
 **Título**: SPOTHOLE: UM MVP PARA AUXÍLIO NA TOMADA DE DECISÕES DE CONDUTORES DE VEÍCULOS MOTORIZADOS DE DUAS RODAS 
 **Autor**: Diego Feitoza  
 **Orientadora**: Profa. Ma. Antônia Diana Braga Nogueira  
