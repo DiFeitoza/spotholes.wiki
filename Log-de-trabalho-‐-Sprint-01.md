@@ -4,12 +4,12 @@ Descreve os trabalhos realizados a cada dia na sprint.
 
 ## Sprint 1 - dia 1 (quita-feira)
 
-### Atividades:
+### Atividades
 - Organização do projeto/repositório no github (estudo e aprendizado prático geral, criação e edição das issues para cada funcionalidade prevista no backlog de produto, definição das 8 sprints, Edição das views do projeto)
 - Detalhamento dos requisitos da Sprint 1, porém ficou incompleto.
 
 ## Sprint 1 - dia 2 (sexta-feira)
-### Atividades:
+### Atividades
 
 11:00 26/04/2024 - Início
 
