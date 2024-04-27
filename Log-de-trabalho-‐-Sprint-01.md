@@ -42,3 +42,23 @@ Descreve os trabalhos realizados a cada dia na sprint de forma simplificada, qua
 - Criei o projeto spotholes-android (não comitado)
 
 20:14 26/04/2024 - Fim
+
+## Sprint 1 - dia 3 (sábado)
+### Atividades
+
+17:00 27/04/2024 - Início
+
+- Refinamento das issues/requisitos da sprint
+
+17:30 27/04/2024 - Fim
+
+18:05 27/04/2024 - Início da Reunião
+
+- Reunião com Líder Técnico, Clebson Uchoa
+- Apresentei a ideia que será desenvolvida, a organização do projeto via GitHub, o processo com a separação do desenvolvimento em sprints e em marcos de MVP. O backlog de produto de maneira geral e da primeira sprint. Conversamos sobre controle de versão de pacotes e da SDK flutter/dart, se poderia seguir um exemplo de integração da API do google maps que já consegui funcionar em versão anterior ou seguir do zero com versões mais atualizadas. Decidimos começar o projeto do zero mesmo com versões atualizadas.
+- Fui orientado a trabalhar com branchs por feature, mesmo trabalhando só
+- Validei a arquitetura para MVC
+- Validei o uso das bibliotecas GetIt e Signals
+- Foi decidido iniciar o projeto a partir de um core que funcionará como uma interface de backend da aplicação com um server json, porém fui alertado sobre trabalhar com um serviço em nuvem como o firebase
+
+19:20 27/04/2024 - Fim da Reunião
