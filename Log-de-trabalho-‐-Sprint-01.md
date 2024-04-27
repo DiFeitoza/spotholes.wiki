@@ -60,5 +60,6 @@ Descreve os trabalhos realizados a cada dia na sprint de forma simplificada, qua
 - Validei a arquitetura para MVC
 - Validei o uso das bibliotecas GetIt e Signals
 - Foi decidido iniciar o projeto a partir de um core que funcionará como uma interface de backend da aplicação com um server json, porém fui alertado sobre trabalhar com um serviço em nuvem como o firebase
+- Foi falado sobre a padronização das branches e PRs do projeto para rastreio. Por padrão eles utilizavam algo como /<id-da-sprint>/<id-da-issue>/<titulo-da-branch><nome-do-dev>/...
 
 19:20 27/04/2024 - Fim da Reunião
